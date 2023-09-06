@@ -83,7 +83,7 @@ Enter the following commands: <br>
 > #Set DNS server address <br>
 > Set-DNSClientServerAddress -InterfaceAlias [ALIAS] -ServerAddresses 10.0.5.2 <br>
 > #Restart the interface <br>
-> Restart-NetAdapter -Name Ethernet0 <br>
+> Restart-NetAdapter -Name [ALIAS] <br>
 
 The Windows VM should now have access to the network, return to pfSense web-config. <br>
 
