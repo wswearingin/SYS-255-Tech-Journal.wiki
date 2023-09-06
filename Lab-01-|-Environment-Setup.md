@@ -21,9 +21,11 @@ Hostname = fw01-will <br>
 Domain = will.local <br>
 Primary DNS = 8.8.8.8 <br>
 
-Block Private Networks from Entering WAN = false
+Block Private Networks from Entering WAN = false <br>
 
-Change password from default. 
+Change password from default. <br>
+
+Under System > Advanced check the option to password protect the console. <br>
 
 ### Console Inputs for Rebuild
 > 1 <br>
