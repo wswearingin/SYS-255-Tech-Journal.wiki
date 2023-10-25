@@ -1,4 +1,4 @@
-# Base Configuration
+### Base Configuration
 1. Install httpd using yum
     > yum install -y httpd
 2. Add HTTP and HTTPS to firewalld 
@@ -10,7 +10,7 @@
 4. Enable & Start httpd
     > systemctl enable --now httpd
 
-# Additional Config
+### Additional Config
 Can install PHP using <be>
 > yum install -y PHP
 
